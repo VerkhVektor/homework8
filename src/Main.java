@@ -4,7 +4,7 @@ void main() {
     //1ое задание
 
     int[] numbersArr = new int[3];
-    for (int i = 0; i < numbersArr.length ; i++) {
+    for (int i = 0; i < numbersArr.length; i++) {
         numbersArr[i] = i + 1;
     }
     System.out.println(Arrays.toString(numbersArr));
@@ -14,16 +14,14 @@ void main() {
     System.out.println(Arrays.toString(doubleArr));
 
 
-    String [] stringArray = new String[5];
-    for(int i = 0; i < stringArray.length; i++){
+    String[] stringArray = new String[5];
+    for (int i = 0; i < stringArray.length; i++) {
         Scanner stringScan = new Scanner(System.in);
-        System.out.println("Введите слово №"+ (i+1));
+        System.out.println("Введите слово №" + (i + 1));
         String c = stringScan.nextLine();
-        stringArray [i] = c;
+        stringArray[i] = c;
     }
     System.out.println(Arrays.toString(stringArray));
-
-
 
 
     //Задание 2
@@ -53,7 +51,6 @@ void main() {
         }
         System.out.print(stringArray[index] + ", ");
     }
-
 
 
     // Задание 3
@@ -91,15 +88,12 @@ void main() {
 
     //задание 4
 
-    for (int i =0; i < numbersArr.length; i++){
-        if (numbersArr[i] % 2 != 0){
-            numbersArr[i] +=1;
+    for (int i = 0; i < numbersArr.length; i++) {
+        if (numbersArr[i] % 2 != 0) {
+            numbersArr[i] += 1;
         }
     }
     System.out.println(Arrays.toString(numbersArr));
-
-
-
 
 
 }
